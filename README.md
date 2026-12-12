@@ -9,6 +9,14 @@ Kode sumber aplikasi Android buatan **sukma4dp**. Monitor Kaget tidak termasuk d
 | [SukmaTools](sukma-tools/) | Paket alat bantu offline: HitungJual, BagiTagihan, CaptionJualan, SehatKu, KonversiKu, TargetKu, dan hub-nya. |
 | [MuseNatix](musenatix/) | Multi-slot Muse dengan sesi WebView terpisah per slot, login manual per akun. |
 
+
+## Unduh APK
+
+- [SukmaSwitcher-v1.0.0.apk](https://github.com/sukma4dp/Sukma-apps/releases/download/v1.0.0/SukmaSwitcher-v1.0.0.apk)
+- [MuseNatix-v1.5.apk](https://github.com/sukma4dp/Sukma-apps/releases/download/v1.0.0/MuseNatix-v1.5.apk)
+
+Semua rilis: https://github.com/sukma4dp/Sukma-apps/releases
+
 ## Lisensi
 
 MIT atas nama sukma4dp, lihat [LICENSE](LICENSE). Khusus Sukma Switcher, lisensi dan kredit pembuat aslinya tetap berlaku dan tersimpan di folder `sukma-switcher/`.
