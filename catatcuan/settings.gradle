@@ -1,0 +1,17 @@
+pluginManagement {
+    repositories {
+        maven { url = uri("/home/hatch/.m2/repository") }
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositories {
+        maven { url = uri("/home/hatch/.m2/repository") }
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = "CatatCuan"
+include ":app"

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="id.sutan.musenatix">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application
+        android:label="MuseNatix"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@android:style/Theme.Material.NoActionBar"
+        android:allowBackup="false"
+        android:usesCleartextTraffic="false">
+        <activity android:name=".MainActivity" android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".SlotActivities$Slot0Activity" android:exported="false" android:process=":slot0" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".SlotActivities$Slot1Activity" android:exported="false" android:process=":slot1" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".SlotActivities$Slot2Activity" android:exported="false" android:process=":slot2" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".SlotActivities$Slot3Activity" android:exported="false" android:process=":slot3" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".SlotActivities$Slot4Activity" android:exported="false" android:process=":slot4" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".SlotActivities$Slot5Activity" android:exported="false" android:process=":slot5" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".SlotActivities$Slot6Activity" android:exported="false" android:process=":slot6" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".SlotActivities$Slot7Activity" android:exported="false" android:process=":slot7" android:configChanges="orientation|screenSize|keyboardHidden"/>
+    </application>
+</manifest>

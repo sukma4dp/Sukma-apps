@@ -1,0 +1,90 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "id.sutan.sukmatools"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "id.sutan.sukmatools"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+        buildConfigField "String", "MODE", "\"hub\""
+        resValue "string", "app_name", "SukmaTools"
+    }
+
+    flavorDimensions "app"
+    productFlavors {
+        hub {
+            dimension "app"
+        }
+        hitungjual {
+            dimension "app"
+            applicationIdSuffix ".hitungjual"
+            buildConfigField "String", "MODE", "\"hitungjual\""
+            resValue "string", "app_name", "HitungJual"
+        }
+        bagitagihan {
+            dimension "app"
+            applicationIdSuffix ".bagitagihan"
+            buildConfigField "String", "MODE", "\"bagitagihan\""
+            resValue "string", "app_name", "BagiTagihan"
+        }
+        captionjualan {
+            dimension "app"
+            applicationIdSuffix ".captionjualan"
+            buildConfigField "String", "MODE", "\"captionjualan\""
+            resValue "string", "app_name", "CaptionJualan"
+        }
+        sehatku {
+            dimension "app"
+            applicationIdSuffix ".sehatku"
+            buildConfigField "String", "MODE", "\"sehatku\""
+            resValue "string", "app_name", "SehatKu"
+        }
+        konversiku {
+            dimension "app"
+            applicationIdSuffix ".konversiku"
+            buildConfigField "String", "MODE", "\"konversiku\""
+            resValue "string", "app_name", "KonversiKu"
+        }
+        targetku {
+            dimension "app"
+            applicationIdSuffix ".targetku"
+            buildConfigField "String", "MODE", "\"targetku\""
+            resValue "string", "app_name", "TargetKu"
+        }
+    }
+
+    signingConfigs {
+        debug {
+            storeFile file("../debug.keystore")
+            storePassword "android"
+            keyAlias "androiddebugkey"
+            keyPassword "android"
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.debug
+            minifyEnabled false
+        }
+        release {
+            signingConfig signingConfigs.debug
+            minifyEnabled false
+        }
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
